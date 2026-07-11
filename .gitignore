@@ -1,0 +1,35 @@
+# Secrets — never commit these
+.env
+.env.*
+*.pem
+*.key
+config/secrets.yaml
+**/credentials*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+venv/
+env/
+.venv/
+
+# Datasets (too large for git; download separately per README)
+dataset/
+_raw_extracted/
+*.wav
+*.zip
+
+# Trained models / experiment outputs (also too large for git)
+runs/
+checkpoints/
+*.pt
+*.pth
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

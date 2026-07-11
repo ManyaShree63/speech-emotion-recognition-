@@ -1,0 +1,8 @@
+torch>=2.0
+librosa>=0.8
+soundfile
+scikit-learn
+matplotlib
+numpy
+pandas
+pytest
